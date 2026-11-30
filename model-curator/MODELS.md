@@ -1,6 +1,6 @@
 # OpenCode model frontiers
 
-**AA Intelligence Index v5.0 · 2026-11-28 · 158 scored configurations**
+**AA Intelligence Index v5.0 · 2026-11-30 · 159 scored configurations**
 
 Higher score, lower AA $/task is better. Each row is a non-dominated model/effort combination.
 Point numbers match table rows. Both plots share numeric axes; task cost is logarithmic.
@@ -97,7 +97,6 @@ OpenCode input/output $ per million tokens; does not alter AA $/task.
 
 | Model | Available on | Catalog rates | Regular rates / condition |
 |---|---|---:|---|
-| `gemini-4-argon` | Go, Paid | $2/$10 | $4/$20 from 2026-12-01 |
 | `claude-fable-5-2` | Paid | $8/$40 | ×{'text': 2} under catalog conditions |
 | `claude-opus-4-8` | Paid | $5/$25 | ×{'text': 2} under catalog conditions |
 | `claude-opus-5` | Paid | $5/$25 | ×{'text': 2} under catalog conditions |
@@ -105,6 +104,7 @@ OpenCode input/output $ per million tokens; does not alter AA $/task.
 | `gemini-3.6-flash` | Paid | $0.75/$3.75 | $1.5/$7.5 from 2027-01-01 |
 | `gemini-3.7-flash` | Paid | $0.75/$3.75 | $1.5/$7.5 from 2027-01-01 |
 | `gemini-3.8-flash` | Paid | $0.75/$3.75 | $1.5/$7.5 from 2027-01-01 |
+| `gemini-4-argon` | Paid | $4/$20 | ×0.5 under catalog conditions |
 | `gpt-5` | Paid | $1.07/$8.5 | ×{'text': 2} under catalog conditions; ×{'text': 0.5} under catalog conditions |
 | `gpt-5-nano` | Paid | $0.05/$0.4 | ×{'text': 0.5} under catalog conditions |
 | `gpt-5.1` | Paid | $1.07/$8.5 | ×{'text': 2} under catalog conditions; ×{'text': 0.5} under catalog conditions |
