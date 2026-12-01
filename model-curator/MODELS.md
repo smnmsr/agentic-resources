@@ -1,6 +1,6 @@
 # OpenCode model frontiers
 
-**AA Intelligence Index v5.0 · 2026-11-30 · 159 scored configurations**
+**AA Intelligence Index v5.0 · 2026-12-01 · 160 scored configurations**
 
 Higher score, lower AA $/task is better. Each row is a non-dominated model/effort combination.
 Point numbers match table rows. Both plots share numeric axes; task cost is logarithmic.
@@ -8,7 +8,7 @@ AA benchmark-task cost is a proxy—not your OpenCode bill or Go allowance usage
 
 ## Go frontier
 
-**14/37 endpoints matched · 26 configurations · 12 frontier points**
+**13/35 endpoints matched · 25 configurations · 12 frontier points**
 
 ![Go Pareto plot](plots/go.svg)
 
@@ -39,7 +39,7 @@ Score bands: Small <25, Medium <40, Strong ≥40 (lower bounds inclusive). Log-c
 | 11 | `kimi-k3.1-pro` | [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | 46.6 | 3.6812 |
 | 12 | `gemini-4-argon` | [Gemini 4 Argon (High)](https://artificialanalysis.ai/models/gemini-4-argon) | 50.5 | 7.0616 |
 
-Not ranked: 3 missing score/cost; 3 unmatched identity/pricing; 1 unsupported effort.
+Not ranked: 2 missing score/cost; 3 unmatched identity/pricing; 1 unsupported effort.
 
 ## Paid frontier
 
@@ -87,7 +87,7 @@ Not ranked: 32 missing score/cost; 8 unmatched identity/pricing; 1 unsupported e
 ## Privacy filter
 
 No request-data training; US/EU hosting only. Unknown endpoints excluded. Reviewed 2026-11-10.
-- Go: `deepseek-v4-pro`, `deepseek-v4.1-flash`, `gemini-decision-1`, `gemini-embedding-2`, `gpt-6-luna-decision`, `hungerg-free`, `hy4-flash-free`, `iceman-contributor-free`, `jev-1.14`, `longcat-2.5`, `muse-spark-1.2-contributor`, `muse-spark-1.3-contributor`, `qwen3-embedding-8b`, `qwen4-max`, `text-embedding-3-small`.
+- Go: `deepseek-v4-pro`, `deepseek-v4.1-flash`, `gemini-decision-1`, `gemini-embedding-2`, `gpt-6-luna-decision`, `hy4-flash`, `iceman-contributor-free`, `jev-1.14`, `longcat-2.5`, `muse-spark-1.2-contributor`, `muse-spark-1.3-contributor`, `qwen3-embedding-8b`, `qwen4-max`, `step-5`, `text-embedding-3-small`.
 - Paid: `bge-m3`, `big-pickle`, `codestral-embed`, `cohere-embed-v5-fast`, `cohere-embed-v5-pro`, `flint-40b-free`, `gemini-4-carbon`, `gemini-4-hydrogen`, `gemini-4-neon`, `gemini-decision-1`, `gemini-embedding-001`, `gemini-embedding-2`, `gemini-nano-banana-2.1`, `gemini-omni-1.2-flash`, `gpt-6-luna-decision`, `gpt-6.2-astra`, `gpt-6.2-sol`, `gpt-image-2.5-sunburst`, `gpt-live-1`, `gpt-live-1.1`, `gpt-transcribe`, `grok-imagine-image-2.0`, `grok-imagine-video-1.5`, `grok-imagine-video-1.5-lite`, `grok-voice-transcribe-2.0`, `hy4-flash-free`, `iceman-free`, `jev-1.13`, `jev-1.13-free`, `jev-1.14`, `kimi-k3.1-pro`, `mimo-v2.6-flash-free`, `mistral-embed`, `nemotron-3.5-lightning-free`, `nemotron-3.5-super-vl-free`, `qwen3-embedding-8b`, `seaglass-alpha-free`, `text-embedding-3-large`, `text-embedding-3-small`, `voyage-4`, `voyage-code-4`.
 Policy sources: [Go](https://opencode.ai/docs/console/go#privacy) · [Paid](https://opencode.ai/docs/console/models#privacy).
 

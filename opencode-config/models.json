@@ -112,7 +112,7 @@
         "hy4": {
           "disabled": true
         },
-        "hy4-flash-free": {
+        "hy4-flash": {
           "disabled": true
         },
         "hy4-preview": {
@@ -191,6 +191,9 @@
           "disabled": true
         },
         "space-bunny": {
+          "disabled": true
+        },
+        "step-5": {
           "disabled": true
         },
         "step-5-preview": {
