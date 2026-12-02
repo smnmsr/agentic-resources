@@ -61,16 +61,25 @@
             }
           }
         },
+        "go-nano": {
+          "modelID": "gpt-6-luna",
+          "name": "Go Nano",
+          "disabled": false,
+          "settings": {
+            "reasoningEffort": "low"
+          },
+          "capabilities": {
+            "reasoning": {
+              "supported": true
+            }
+          }
+        },
         "go-small": {
-          "modelID": "claude-haiku-5-5",
+          "modelID": "gpt-6-luna",
           "name": "Go Small",
           "disabled": false,
           "settings": {
-            "effort": "medium",
-            "thinking": {
-              "type": "adaptive",
-              "display": "summarized"
-            }
+            "reasoningEffort": "high"
           },
           "capabilities": {
             "reasoning": {
@@ -698,16 +707,25 @@
             }
           }
         },
+        "paid-nano": {
+          "modelID": "gpt-6-luna",
+          "name": "Paid Nano",
+          "disabled": false,
+          "settings": {
+            "reasoningEffort": "low"
+          },
+          "capabilities": {
+            "reasoning": {
+              "supported": true
+            }
+          }
+        },
         "paid-small": {
-          "modelID": "claude-haiku-5-5",
+          "modelID": "gpt-6-luna",
           "name": "Paid Small",
           "disabled": false,
           "settings": {
-            "effort": "medium",
-            "thinking": {
-              "type": "adaptive",
-              "display": "summarized"
-            }
+            "reasoningEffort": "high"
           },
           "capabilities": {
             "reasoning": {
@@ -720,7 +738,7 @@
           "name": "Paid Strong",
           "disabled": false,
           "settings": {
-            "reasoningEffort": "xhigh"
+            "reasoningEffort": "high"
           },
           "capabilities": {
             "reasoning": {
@@ -790,5 +808,6 @@
         }
       }
     }
-  }
+  },
+  "model": "opencode-go/go-small"
 }

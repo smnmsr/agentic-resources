@@ -14,73 +14,71 @@ AA benchmark-task cost is a proxy—not your OpenCode bill or Go allowance usage
 
 ### Curated picks
 
-Score bands: Small <25, Medium <40, Strong ≥40 (lower bounds inclusive). Log-cost upper hull within each band; largest slope drop per band. Candidates less than 3 score points apart keep the cheaper one. Empty bands are omitted; endpoint fallback uses the highest score. These are selection heuristics, not measured score uncertainty.
+Score bands: Nano <15, Small <25, Medium <40, Strong ≥40 (lower bounds inclusive). Log-cost upper hull within each band; largest slope drop per band. Candidates less than 3 score points apart keep the cheaper one. Empty bands are omitted; endpoint fallback uses the highest score. These are selection heuristics, not measured score uncertainty.
 
 | Tier | Plot # | AA configuration | Score | AA $/task |
 |---|---:|---|---:|---:|
-| Small | 5 | Claude Haiku 5.5 (Medium) | 24.6 | 0.0918 |
-| Medium | 9 | Claude Haiku 5.5 (Xhigh) | 34.6 | 0.2484 |
-| Strong | 12 | Gemini 4 Argon (High) | 50.5 | 7.0616 |
+| Nano | 1 | GPT-6 Luna (Low) | 10 | 0.0051 |
+| Small | 4 | GPT-6 Luna (High) | 21 | 0.0729 |
+| Medium | 9 | Claude Haiku 5.5 (Xhigh) | 35 | 0.2500 |
+| Strong | 12 | Gemini 4 Argon (High) | 51 | 7.0600 |
 
 ### Full frontier
 
 | # | OpenCode model | AA configuration | Score | AA $/task |
 |---:|---|---|---:|---:|
-| 1 | `gpt-6-luna` | [GPT-6 Luna (Low)](https://artificialanalysis.ai/models/gpt-6-luna-low) | 9.7 | 0.0051 |
-| 2 | `gpt-6-luna` | [GPT-6 Luna (Medium)](https://artificialanalysis.ai/models/gpt-6-luna-medium) | 18.5 | 0.0422 |
-| 3 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Low)](https://artificialanalysis.ai/models/claude-haiku-5-5-low) | 18.6 | 0.0438 |
-| 4 | `gpt-6-luna` | [GPT-6 Luna (High)](https://artificialanalysis.ai/models/gpt-6-luna-high) | 21.5 | 0.0729 |
-| 5 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Medium)](https://artificialanalysis.ai/models/claude-haiku-5-5-medium) | 24.6 | 0.0918 |
-| 6 | `mimo-v2.6-flash` | [MiMo-V2.6-Flash](https://artificialanalysis.ai/models/mimo-v2-6-flash) | 26.8 | 0.1285 |
-| 7 | `gpt-6-luna` | [GPT-6 Luna (Max)](https://artificialanalysis.ai/models/gpt-6-luna) | 27.9 | 0.1520 |
-| 8 | `claude-haiku-5-5` | [Claude Haiku 5.5 (High)](https://artificialanalysis.ai/models/claude-haiku-5-5-high) | 30 | 0.1586 |
-| 9 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Xhigh)](https://artificialanalysis.ai/models/claude-haiku-5-5-xhigh) | 34.6 | 0.2484 |
-| 10 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Max)](https://artificialanalysis.ai/models/claude-haiku-5-5) | 36.5 | 0.4110 |
-| 11 | `kimi-k3.1-pro` | [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | 46.6 | 3.6812 |
-| 12 | `gemini-4-argon` | [Gemini 4 Argon (High)](https://artificialanalysis.ai/models/gemini-4-argon) | 50.5 | 7.0616 |
+| 1 | `gpt-6-luna` | [GPT-6 Luna (Low)](https://artificialanalysis.ai/models/gpt-6-luna-low) | 10 | 0.0051 |
+| 2 | `gpt-6-luna` | [GPT-6 Luna (Medium)](https://artificialanalysis.ai/models/gpt-6-luna-medium) | 18 | 0.0422 |
+| 3 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Low)](https://artificialanalysis.ai/models/claude-haiku-5-5-low) | 19 | 0.0438 |
+| 4 | `gpt-6-luna` | [GPT-6 Luna (High)](https://artificialanalysis.ai/models/gpt-6-luna-high) | 21 | 0.0729 |
+| 5 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Medium)](https://artificialanalysis.ai/models/claude-haiku-5-5-medium) | 25 | 0.0918 |
+| 6 | `mimo-v2.6-flash` | [MiMo-V2.6-Flash](https://artificialanalysis.ai/models/mimo-v2-6-flash) | 27 | 0.1300 |
+| 7 | `gpt-6-luna` | [GPT-6 Luna (Max)](https://artificialanalysis.ai/models/gpt-6-luna) | 28 | 0.1500 |
+| 8 | `claude-haiku-5-5` | [Claude Haiku 5.5 (High)](https://artificialanalysis.ai/models/claude-haiku-5-5-high) | 30 | 0.1600 |
+| 9 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Xhigh)](https://artificialanalysis.ai/models/claude-haiku-5-5-xhigh) | 35 | 0.2500 |
+| 10 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Max)](https://artificialanalysis.ai/models/claude-haiku-5-5) | 37 | 0.4100 |
+| 11 | `kimi-k3.1-pro` | [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | 47 | 3.6800 |
+| 12 | `gemini-4-argon` | [Gemini 4 Argon (High)](https://artificialanalysis.ai/models/gemini-4-argon) | 51 | 7.0600 |
 
 Not ranked: 2 missing score/cost; 3 unmatched identity/pricing; 1 unsupported effort.
 
 ## Paid frontier
 
-**26/108 endpoints matched · 66 configurations · 19 frontier points**
+**26/108 endpoints matched · 66 configurations · 15 frontier points**
 
 ![Paid Pareto plot](plots/paid.svg)
 
 ### Curated picks
 
-Score bands: Small <25, Medium <40, Strong <55, Flagship ≥55 (lower bounds inclusive). Log-cost upper hull within each band; largest slope drop per band. Candidates less than 3 score points apart keep the cheaper one. Empty bands are omitted; endpoint fallback uses the highest score. These are selection heuristics, not measured score uncertainty.
+Score bands: Nano <15, Small <25, Medium <40, Strong <55, Flagship ≥55 (lower bounds inclusive). Log-cost upper hull within each band; largest slope drop per band. Candidates less than 3 score points apart keep the cheaper one. Empty bands are omitted; endpoint fallback uses the highest score. These are selection heuristics, not measured score uncertainty.
 
 | Tier | Plot # | AA configuration | Score | AA $/task |
 |---|---:|---|---:|---:|
-| Small | 5 | Claude Haiku 5.5 (Medium) | 24.6 | 0.0918 |
-| Medium | 8 | GPT-6.1 Sol (Low) | 34.8 | 0.1615 |
-| Strong | 11 | GPT-6.1 Sol (Xhigh) | 52.4 | 0.7640 |
-| Flagship | 17 | Claude Fable 5.2 (High, Default Fallback) | 61.9 | 9.0784 |
+| Nano | 1 | GPT-6 Luna (Low) | 10 | 0.0051 |
+| Small | 4 | GPT-6 Luna (High) | 21 | 0.0729 |
+| Medium | 7 | GPT-6.1 Sol (Low) | 35 | 0.1600 |
+| Strong | 9 | GPT-6.1 Sol (High) | 50 | 0.5900 |
+| Flagship | 14 | Claude Fable 5.2 (High, Default Fallback) | 62 | 9.0800 |
 
 ### Full frontier
 
 | # | OpenCode model | AA configuration | Score | AA $/task |
 |---:|---|---|---:|---:|
-| 1 | `gpt-6-luna` | [GPT-6 Luna (Low)](https://artificialanalysis.ai/models/gpt-6-luna-low) | 9.7 | 0.0051 |
-| 2 | `gpt-6-luna` | [GPT-6 Luna (Medium)](https://artificialanalysis.ai/models/gpt-6-luna-medium) | 18.5 | 0.0422 |
-| 3 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Low)](https://artificialanalysis.ai/models/claude-haiku-5-5-low) | 18.6 | 0.0438 |
-| 4 | `gpt-6-luna` | [GPT-6 Luna (High)](https://artificialanalysis.ai/models/gpt-6-luna-high) | 21.5 | 0.0729 |
-| 5 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Medium)](https://artificialanalysis.ai/models/claude-haiku-5-5-medium) | 24.6 | 0.0918 |
-| 6 | `gpt-6-luna` | [GPT-6 Luna (Max)](https://artificialanalysis.ai/models/gpt-6-luna) | 27.9 | 0.1520 |
-| 7 | `claude-haiku-5-5` | [Claude Haiku 5.5 (High)](https://artificialanalysis.ai/models/claude-haiku-5-5-high) | 30 | 0.1586 |
-| 8 | `gpt-6.1-sol` | [GPT-6.1 Sol (Low)](https://artificialanalysis.ai/models/gpt-6-1-sol-low) | 34.8 | 0.1615 |
-| 9 | `gpt-6.1-sol` | [GPT-6.1 Sol (Medium)](https://artificialanalysis.ai/models/gpt-6-1-sol-medium) | 46.3 | 0.3594 |
-| 10 | `gpt-6.1-sol` | [GPT-6.1 Sol (High)](https://artificialanalysis.ai/models/gpt-6-1-sol-high) | 50.3 | 0.5910 |
-| 11 | `gpt-6.1-sol` | [GPT-6.1 Sol (Xhigh)](https://artificialanalysis.ai/models/gpt-6-1-sol-xhigh) | 52.4 | 0.7640 |
-| 12 | `gpt-6.1-sol` | [GPT-6.1 Sol (Max)](https://artificialanalysis.ai/models/gpt-6-1-sol) | 54.7 | 1.2721 |
-| 13 | `gpt-6-astra` | [GPT-6 Astra (High)](https://artificialanalysis.ai/models/gpt-6-astra-high) | 54.9 | 3.2386 |
-| 14 | `gpt-6-astra` | [GPT-6 Astra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-astra-xhigh) | 55.4 | 3.6589 |
-| 15 | `claude-fable-5-2` | [Claude Fable 5.2 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-medium) | 56.3 | 3.8026 |
-| 16 | `claude-opus-5-5` | [Claude Opus 5.5 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-xhigh) | 57.5 | 6.0472 |
-| 17 | `claude-fable-5-2` | [Claude Fable 5.2 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-high) | 61.9 | 9.0784 |
-| 18 | `claude-fable-5-2` | [Claude Fable 5.2 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-xhigh) | 62.2 | 14.8286 |
-| 19 | `claude-fable-5-2` | [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | 64.8 | 26.5386 |
+| 1 | `gpt-6-luna` | [GPT-6 Luna (Low)](https://artificialanalysis.ai/models/gpt-6-luna-low) | 10 | 0.0051 |
+| 2 | `gpt-6-luna` | [GPT-6 Luna (Medium)](https://artificialanalysis.ai/models/gpt-6-luna-medium) | 18 | 0.0422 |
+| 3 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Low)](https://artificialanalysis.ai/models/claude-haiku-5-5-low) | 19 | 0.0438 |
+| 4 | `gpt-6-luna` | [GPT-6 Luna (High)](https://artificialanalysis.ai/models/gpt-6-luna-high) | 21 | 0.0729 |
+| 5 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Medium)](https://artificialanalysis.ai/models/claude-haiku-5-5-medium) | 25 | 0.0918 |
+| 6 | `gpt-6-luna` | [GPT-6 Luna (Max)](https://artificialanalysis.ai/models/gpt-6-luna) | 28 | 0.1500 |
+| 7 | `gpt-6.1-sol` | [GPT-6.1 Sol (Low)](https://artificialanalysis.ai/models/gpt-6-1-sol-low) | 35 | 0.1600 |
+| 8 | `gpt-6.1-sol` | [GPT-6.1 Sol (Medium)](https://artificialanalysis.ai/models/gpt-6-1-sol-medium) | 46 | 0.3600 |
+| 9 | `gpt-6.1-sol` | [GPT-6.1 Sol (High)](https://artificialanalysis.ai/models/gpt-6-1-sol-high) | 50 | 0.5900 |
+| 10 | `gpt-6.1-sol` | [GPT-6.1 Sol (Xhigh)](https://artificialanalysis.ai/models/gpt-6-1-sol-xhigh) | 52 | 0.7600 |
+| 11 | `gpt-6.1-sol` | [GPT-6.1 Sol (Max)](https://artificialanalysis.ai/models/gpt-6-1-sol) | 55 | 1.2700 |
+| 12 | `claude-fable-5-2` | [Claude Fable 5.2 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-medium) | 56 | 3.8000 |
+| 13 | `claude-opus-5-5` | [Claude Opus 5.5 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-xhigh) | 58 | 6.0500 |
+| 14 | `claude-fable-5-2` | [Claude Fable 5.2 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-high) | 62 | 9.0800 |
+| 15 | `claude-fable-5-2` | [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | 65 | 26.5400 |
 
 Not ranked: 31 missing score/cost; 8 unmatched identity/pricing; 1 unsupported effort.
 
