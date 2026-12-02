@@ -1,12 +1,12 @@
 # Shared OpenCode V2 configuration
 
 - `models.json`: **generated** by `model-curator/curate.py`; do not edit manually.
-  Disables every catalog model and enables only `go-small`, `go-medium`,
-  `go-strong` and `paid-small`, `paid-medium`, `paid-strong`, `paid-flagship`
+  Disables every catalog model and enables only `go-nano`, `go-small`, `go-medium`,
+  `go-strong` and `paid-nano`, `paid-small`, `paid-medium`, `paid-strong`, `paid-flagship`
   where available. Picker labels are Go Small, Paid Strong, etc.; the underlying
   model and effort remain documented in `../model-curator/MODELS.md`. Alias
   defaults use the selected effort; manually selecting a variant can override it.
-  No main-session default model is chosen automatically.
+  The main-session default model is `opencode-go/go-small`.
 - `settings.json`: hand-maintained settings (Ponytail and subagent depth).
 - `agents/*.json`: native V2 agent fragments, merged in filename order. Duplicate
   agent IDs across fragments or settings fail the build.

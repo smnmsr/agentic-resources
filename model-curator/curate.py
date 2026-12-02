@@ -18,10 +18,11 @@ CATALOG_URLS = {
 HERE = Path(__file__).resolve().parent
 CLIENT_CATALOG_URL = "https://models.dev/api.json"
 SELECTION = {
-    "Go": [("Small", 25), ("Medium", 40), ("Strong", None)],
-    "Paid": [("Small", 25), ("Medium", 40), ("Strong", 55), ("Flagship", None)],
+    "Go": [("Nano", 15), ("Small", 25), ("Medium", 40), ("Strong", None)],
+    "Paid": [("Nano", 15), ("Small", 25), ("Medium", 40), ("Strong", 55), ("Flagship", None)],
 }
 MIN_SCORE_GAP = 3  # Editorial spacing, not a claim about benchmark uncertainty.
+DEFAULT_MODEL = "opencode-go/go-small"  # Explicit editorial choice; config.py fails if the alias is missing.
 
 
 def fetch(url, headers=None):
@@ -318,8 +319,7 @@ def model_config(aa_models, catalogs, public_catalogs, policy, client_catalog=No
             if point["effort"] is not None:
                 models[alias]["capabilities"] = {"reasoning": {"supported": point["effort"] != "none"}}
         providers[provider_id] = {"models": dict(sorted(models.items()))}
-    # No implicit default choice: defaults can be added here once explicitly chosen.
-    return {"providers": providers}
+    return {"providers": providers, "model": DEFAULT_MODEL}
 
 
 def table(entries):

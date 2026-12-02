@@ -32,5 +32,5 @@ less than 3 score points apart retain the cheaper option, including across bands
 Empty bands stay empty. In `models.json` only the channel-prefixed aliases (for
 example, `go-small` and `paid-strong`) are enabled, displayed as `Go Small` and
 `Paid Strong` without the underlying model name. Every catalog model, including
-the picked ones, is disabled. Alias settings stay fixed; no default model is set. These editorial defaults
+the picked ones, is disabled. Alias settings stay fixed; the default model is `DEFAULT_MODEL` (`go-small`). These editorial defaults
 are `SELECTION` and `MIN_SCORE_GAP` in `curate.py`, not benchmark confidence intervals.

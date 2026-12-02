@@ -46,7 +46,7 @@ class CurateTests(unittest.TestCase):
                 self.assertEqual(models[alias]["name"], f"{channel} Strong")
                 self.assertEqual(models[alias]["settings"], {"reasoningEffort": "high"})
         self.assertTrue(config["providers"]["opencode-go"]["models"]["public-only"]["disabled"])
-        self.assertNotIn("model", config)
+        self.assertEqual(config["model"], curate.DEFAULT_MODEL)
 
     def test_report_ignores_only_generated_date(self):
         report = curate.render(5, [aa()], {"Go": [model()]}, "2026-11-10")
@@ -114,8 +114,8 @@ class CurateTests(unittest.TestCase):
         points = self.points([(1, 10), (2, 24), (4, 35), (8, 43), (16, 48), (32, 51)])
         picks = curate.shortlist(points, "Go")
         self.assertEqual([(tier, p["score"]) for tier, p in picks],
-                         [("Small", 24), ("Medium", 35), ("Strong", 48)])
-        self.assertEqual(curate.shortlist(points[:1], "Paid"), [("Small", points[0])])
+                         [("Nano", 10), ("Small", 24), ("Medium", 35), ("Strong", 48)])
+        self.assertEqual(curate.shortlist(points[:1], "Paid"), [("Nano", points[0])])
         self.assertEqual(curate.shortlist([], "Go"), [])
 
     def test_near_equivalent_candidates_across_band_boundary(self):
@@ -134,7 +134,8 @@ class CurateTests(unittest.TestCase):
         picks = curate.shortlist(points, "Paid")
         self.assertIn(points[7], [p for _, p in picks])
         self.assertNotIn(points[12], [p for _, p in picks])
-        self.assertEqual(len(picks), 4)
+        self.assertEqual(len(picks), 5)
+        self.assertEqual(picks[0], ("Nano", points[0]))
         self.assertIn("| Medium | 8 |", "\n".join(curate.selection_table(points, "Paid")))
 
     def test_privacy_unknown_and_contributor_excluded(self):
