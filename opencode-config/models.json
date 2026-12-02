@@ -2,6 +2,9 @@
   "providers": {
     "opencode-go": {
       "models": {
+        "beam-contributor": {
+          "disabled": true
+        },
         "beam-free": {
           "disabled": true
         },
@@ -122,9 +125,6 @@
           "disabled": true
         },
         "jev-1.14": {
-          "disabled": true
-        },
-        "kimi-k2.7-code": {
           "disabled": true
         },
         "kimi-k3": {
@@ -552,9 +552,6 @@
           "disabled": true
         },
         "kimi-k2.6": {
-          "disabled": true
-        },
-        "kimi-k2.7-code": {
           "disabled": true
         },
         "kimi-k3": {
