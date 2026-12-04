@@ -44,6 +44,9 @@
         "glm-5.3-flash": {
           "disabled": true
         },
+        "glm-5.4": {
+          "disabled": true
+        },
         "go-medium": {
           "modelID": "claude-haiku-5-5",
           "name": "Go Medium",
@@ -176,6 +179,9 @@
           "disabled": true
         },
         "minimax-m3.1-flash-free": {
+          "disabled": true
+        },
+        "minimax-m4": {
           "disabled": true
         },
         "muse-spark-1.2-contributor": {
