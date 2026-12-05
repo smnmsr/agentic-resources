@@ -1177,6 +1177,9 @@
         "step-5-preview-free": {
           "disabled": true
         },
+        "subq-savant-1.4-free": {
+          "disabled": true
+        },
         "text-embedding-3-large": {
           "disabled": true
         },
@@ -1184,6 +1187,9 @@
           "disabled": true
         },
         "tidepool-alpha-free": {
+          "disabled": true
+        },
+        "tinsel-alpha-free": {
           "disabled": true
         },
         "trinity-large-preview-free": {
