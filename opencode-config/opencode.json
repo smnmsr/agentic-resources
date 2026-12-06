@@ -603,6 +603,9 @@
         "step-5-preview-free": {
           "disabled": true
         },
+        "subq-savant-1.4-free": {
+          "disabled": true
+        },
         "text-embedding-3-small": {
           "disabled": true
         }
