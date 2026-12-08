@@ -613,6 +613,9 @@
     },
     "opencode": {
       "models": {
+        "amazon-ergo-1.0": {
+          "disabled": true
+        },
         "beam-free": {
           "disabled": true
         },
@@ -707,6 +710,9 @@
           "disabled": true
         },
         "deepseek-v4.1-flash-free": {
+          "disabled": true
+        },
+        "deepseek-v4.1-flash-ultra-fast": {
           "disabled": true
         },
         "exo-free": {
