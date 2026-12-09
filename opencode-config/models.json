@@ -662,6 +662,9 @@
         "muse-ember-1.0": {
           "disabled": true
         },
+        "muse-ember-1.1-free": {
+          "disabled": true
+        },
         "muse-spark-1.2": {
           "disabled": true
         },
@@ -794,6 +797,12 @@
         "seaglass-alpha-free": {
           "disabled": true
         },
+        "seedance-2.5": {
+          "disabled": true
+        },
+        "seedance-2.5-flash": {
+          "disabled": true
+        },
         "space-bunny-free": {
           "disabled": true
         },
@@ -816,6 +825,12 @@
           "disabled": true
         },
         "trinity-large-preview-free": {
+          "disabled": true
+        },
+        "veo-3.1": {
+          "disabled": true
+        },
+        "veo-3.1-fast": {
           "disabled": true
         },
         "voyage-4": {
