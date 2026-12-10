@@ -570,6 +570,9 @@
         "minimax-m4": {
           "disabled": true
         },
+        "muse-ember-1.1-free": {
+          "disabled": true
+        },
         "muse-spark-1.2-contributor": {
           "disabled": true
         },
@@ -722,6 +725,9 @@
           "disabled": true
         },
         "flint-40b-free": {
+          "disabled": true
+        },
+        "flint-v1.1-free": {
           "disabled": true
         },
         "gemini-3-flash": {
@@ -1172,6 +1178,9 @@
           "disabled": true
         },
         "qwen3.8-max": {
+          "disabled": true
+        },
+        "qwen3.8-omni-flash": {
           "disabled": true
         },
         "qwen4-max-free": {
