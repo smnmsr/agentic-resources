@@ -18,80 +18,72 @@
 <line x1="82" y1="54.00" x2="936" y2="54.00" stroke="#e5e7eb"/>
 <text x="70" y="58.00" text-anchor="end" font-family="sans-serif" font-size="12" fill="#374151">70</text>
 <line x1="82.00" y1="54" x2="82.00" y2="432" stroke="#e5e7eb"/>
-<text x="82.00" y="454" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">$0.0051</text>
-<line x1="149.20" y1="54" x2="149.20" y2="432" stroke="#e5e7eb"/>
-<text x="149.20" y="454" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">$0.01</text>
-<line x1="379.00" y1="54" x2="379.00" y2="432" stroke="#e5e7eb"/>
-<text x="379.00" y="454" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">$0.1</text>
-<line x1="608.79" y1="54" x2="608.79" y2="432" stroke="#e5e7eb"/>
-<text x="608.79" y="454" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">$1</text>
-<line x1="838.59" y1="54" x2="838.59" y2="432" stroke="#e5e7eb"/>
-<text x="838.59" y="454" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">$10</text>
+<text x="82.00" y="454" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">$0.0056</text>
+<line x1="140.50" y1="54" x2="140.50" y2="432" stroke="#e5e7eb"/>
+<text x="140.50" y="454" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">$0.01</text>
+<line x1="372.84" y1="54" x2="372.84" y2="432" stroke="#e5e7eb"/>
+<text x="372.84" y="454" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">$0.1</text>
+<line x1="605.18" y1="54" x2="605.18" y2="432" stroke="#e5e7eb"/>
+<text x="605.18" y="454" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">$1</text>
+<line x1="837.51" y1="54" x2="837.51" y2="432" stroke="#e5e7eb"/>
+<text x="837.51" y="454" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">$10</text>
 <line x1="936.00" y1="54" x2="936.00" y2="432" stroke="#e5e7eb"/>
 <text x="936.00" y="454" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">$26.54</text>
 <line x1="82" y1="432" x2="936" y2="432" stroke="#111827"/>
 <line x1="82" y1="54" x2="82" y2="432" stroke="#111827"/>
-<polyline points="82.00,378.00 292.89,334.80 296.61,329.40 347.45,318.60 370.46,297.00 419.46,280.80 425.90,243.00 506.83,183.60 556.14,162.00 581.40,151.20 632.65,135.00 742.02,129.60 788.44,118.80 828.96,97.20 936.00,81.00" fill="none" stroke="#2563eb" stroke-width="2"/>
-<circle cx="82.00" cy="378.00" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>1. GPT-6 Luna (Low): score 10, $0.0051/task</title></circle>
+<polyline points="82.00,378.00 294.27,334.80 355.85,318.60 406.79,307.80 426.38,243.00 507.55,183.60 560.15,162.00 588.78,151.20 643.36,135.00 739.88,129.60 786.81,118.80 827.77,97.20 936.00,81.00" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="82.00" cy="378.00" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>1. GPT-6 Luna (Low): score 10, $0.0056/task</title></circle>
 <line x1="82.00" y1="378.00" x2="100.00" y2="363.00" stroke="#9ca3af" stroke-width="1"/>
 <rect x="92.00" y="354.00" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
 <text x="100.00" y="367.00" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">1</text>
-<circle cx="292.89" cy="334.80" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>2. GPT-6 Luna (Medium): score 18, $0.0422/task</title></circle>
-<line x1="292.89" y1="334.80" x2="310.89" y2="319.80" stroke="#9ca3af" stroke-width="1"/>
-<rect x="302.89" y="310.80" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="310.89" y="323.80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">2</text>
-<circle cx="296.61" cy="329.40" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>3. Claude Haiku 5.5 (Low): score 19, $0.0438/task</title></circle>
-<line x1="296.61" y1="329.40" x2="278.61" y2="314.40" stroke="#9ca3af" stroke-width="1"/>
-<rect x="270.61" y="305.40" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="278.61" y="318.40" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">3</text>
-<circle cx="347.45" cy="318.60" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>4. GPT-6 Luna (High): score 21, $0.0729/task</title></circle>
-<line x1="347.45" y1="318.60" x2="365.45" y2="337.60" stroke="#9ca3af" stroke-width="1"/>
-<rect x="357.45" y="328.60" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="365.45" y="341.60" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">4</text>
-<circle cx="370.46" cy="297.00" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>5. Claude Haiku 5.5 (Medium): score 25, $0.0918/task</title></circle>
-<line x1="370.46" y1="297.00" x2="388.46" y2="282.00" stroke="#9ca3af" stroke-width="1"/>
-<rect x="380.46" y="273.00" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="388.46" y="286.00" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">5</text>
-<circle cx="419.46" cy="280.80" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>6. GPT-6 Luna (Max): score 28, $0.1500/task</title></circle>
-<line x1="419.46" y1="280.80" x2="437.46" y2="265.80" stroke="#9ca3af" stroke-width="1"/>
-<rect x="429.46" y="256.80" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="437.46" y="269.80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">6</text>
-<circle cx="425.90" cy="243.00" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>7. GPT-6.1 Sol (Low): score 35, $0.1600/task</title></circle>
-<line x1="425.90" y1="243.00" x2="443.90" y2="228.00" stroke="#9ca3af" stroke-width="1"/>
-<rect x="435.90" y="219.00" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="443.90" y="232.00" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">7</text>
-<circle cx="506.83" cy="183.60" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>8. GPT-6.1 Sol (Medium): score 46, $0.3600/task</title></circle>
-<line x1="506.83" y1="183.60" x2="524.83" y2="168.60" stroke="#9ca3af" stroke-width="1"/>
-<rect x="516.83" y="159.60" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="524.83" y="172.60" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">8</text>
-<circle cx="556.14" cy="162.00" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>9. GPT-6.1 Sol (High): score 50, $0.5900/task</title></circle>
-<line x1="556.14" y1="162.00" x2="538.14" y2="147.00" stroke="#9ca3af" stroke-width="1"/>
-<rect x="530.14" y="138.00" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="538.14" y="151.00" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">9</text>
-<circle cx="581.40" cy="151.20" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>10. GPT-6.1 Sol (Xhigh): score 52, $0.7600/task</title></circle>
-<line x1="581.40" y1="151.20" x2="603.40" y2="136.20" stroke="#9ca3af" stroke-width="1"/>
-<rect x="591.40" y="127.20" width="24" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="603.40" y="140.20" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">10</text>
-<circle cx="632.65" cy="135.00" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>11. GPT-6.1 Sol (Max): score 55, $1.2700/task</title></circle>
-<line x1="632.65" y1="135.00" x2="654.65" y2="120.00" stroke="#9ca3af" stroke-width="1"/>
-<rect x="642.65" y="111.00" width="24" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="654.65" y="124.00" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">11</text>
-<circle cx="742.02" cy="129.60" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>12. Claude Fable 5.2 (Medium, Default Fallback): score 56, $3.8000/task</title></circle>
-<line x1="742.02" y1="129.60" x2="764.02" y2="114.60" stroke="#9ca3af" stroke-width="1"/>
-<rect x="752.02" y="105.60" width="24" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="764.02" y="118.60" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">12</text>
-<circle cx="788.44" cy="118.80" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>13. Claude Opus 5.5 (Xhigh, Default Fallback): score 58, $6.0500/task</title></circle>
-<line x1="788.44" y1="118.80" x2="810.44" y2="103.80" stroke="#9ca3af" stroke-width="1"/>
-<rect x="798.44" y="94.80" width="24" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="810.44" y="107.80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">13</text>
-<circle cx="828.96" cy="97.20" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>14. Claude Fable 5.2 (High, Default Fallback): score 62, $9.0800/task</title></circle>
-<line x1="828.96" y1="97.20" x2="850.96" y2="82.20" stroke="#9ca3af" stroke-width="1"/>
-<rect x="838.96" y="73.20" width="24" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="850.96" y="86.20" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">14</text>
-<circle cx="936.00" cy="81.00" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>15. Claude Fable 5.2 (Max, Default Fallback): score 65, $26.5400/task</title></circle>
+<circle cx="294.27" cy="334.80" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>2. GPT-6 Luna (Medium): score 18, $0.0459/task</title></circle>
+<line x1="294.27" y1="334.80" x2="312.27" y2="319.80" stroke="#9ca3af" stroke-width="1"/>
+<rect x="304.27" y="310.80" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
+<text x="312.27" y="323.80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">2</text>
+<circle cx="355.85" cy="318.60" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>3. GPT-6 Luna (High): score 21, $0.0845/task</title></circle>
+<line x1="355.85" y1="318.60" x2="373.85" y2="303.60" stroke="#9ca3af" stroke-width="1"/>
+<rect x="365.85" y="294.60" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
+<text x="373.85" y="307.60" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">3</text>
+<circle cx="406.79" cy="307.80" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>4. GPT-6 Luna (Xhigh): score 23, $0.1400/task</title></circle>
+<line x1="406.79" y1="307.80" x2="424.79" y2="292.80" stroke="#9ca3af" stroke-width="1"/>
+<rect x="416.79" y="283.80" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
+<text x="424.79" y="296.80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">4</text>
+<circle cx="426.38" cy="243.00" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>5. GPT-6.1 Sol (Low): score 35, $0.1700/task</title></circle>
+<line x1="426.38" y1="243.00" x2="444.38" y2="228.00" stroke="#9ca3af" stroke-width="1"/>
+<rect x="436.38" y="219.00" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
+<text x="444.38" y="232.00" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">5</text>
+<circle cx="507.55" cy="183.60" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>6. GPT-6.1 Sol (Medium): score 46, $0.3800/task</title></circle>
+<line x1="507.55" y1="183.60" x2="525.55" y2="168.60" stroke="#9ca3af" stroke-width="1"/>
+<rect x="517.55" y="159.60" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
+<text x="525.55" y="172.60" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">6</text>
+<circle cx="560.15" cy="162.00" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>7. GPT-6.1 Sol (High): score 50, $0.6400/task</title></circle>
+<line x1="560.15" y1="162.00" x2="542.15" y2="147.00" stroke="#9ca3af" stroke-width="1"/>
+<rect x="534.15" y="138.00" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
+<text x="542.15" y="151.00" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">7</text>
+<circle cx="588.78" cy="151.20" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>8. GPT-6.1 Sol (Xhigh): score 52, $0.8500/task</title></circle>
+<line x1="588.78" y1="151.20" x2="606.78" y2="136.20" stroke="#9ca3af" stroke-width="1"/>
+<rect x="598.78" y="127.20" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
+<text x="606.78" y="140.20" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">8</text>
+<circle cx="643.36" cy="135.00" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>9. GPT-6.1 Sol (Max): score 55, $1.4600/task</title></circle>
+<line x1="643.36" y1="135.00" x2="661.36" y2="120.00" stroke="#9ca3af" stroke-width="1"/>
+<rect x="653.36" y="111.00" width="16" height="18" rx="3" fill="white" stroke="#d1d5db"/>
+<text x="661.36" y="124.00" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">9</text>
+<circle cx="739.88" cy="129.60" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>10. Claude Fable 5.2 (Medium, Default Fallback): score 56, $3.8000/task</title></circle>
+<line x1="739.88" y1="129.60" x2="761.88" y2="114.60" stroke="#9ca3af" stroke-width="1"/>
+<rect x="749.88" y="105.60" width="24" height="18" rx="3" fill="white" stroke="#d1d5db"/>
+<text x="761.88" y="118.60" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">10</text>
+<circle cx="786.81" cy="118.80" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>11. Claude Opus 5.5 (Xhigh, Default Fallback): score 58, $6.0500/task</title></circle>
+<line x1="786.81" y1="118.80" x2="808.81" y2="103.80" stroke="#9ca3af" stroke-width="1"/>
+<rect x="796.81" y="94.80" width="24" height="18" rx="3" fill="white" stroke="#d1d5db"/>
+<text x="808.81" y="107.80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">11</text>
+<circle cx="827.77" cy="97.20" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>12. Claude Fable 5.2 (High, Default Fallback): score 62, $9.0800/task</title></circle>
+<line x1="827.77" y1="97.20" x2="849.77" y2="82.20" stroke="#9ca3af" stroke-width="1"/>
+<rect x="837.77" y="73.20" width="24" height="18" rx="3" fill="white" stroke="#d1d5db"/>
+<text x="849.77" y="86.20" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">12</text>
+<circle cx="936.00" cy="81.00" r="4.5" fill="#2563eb" stroke="white" stroke-width="1.5"><title>13. Claude Fable 5.2 (Max, Default Fallback): score 65, $26.5400/task</title></circle>
 <line x1="936.00" y1="81.00" x2="914.00" y2="66.00" stroke="#9ca3af" stroke-width="1"/>
 <rect x="902.00" y="57.00" width="24" height="18" rx="3" fill="white" stroke="#d1d5db"/>
-<text x="914.00" y="70.00" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">15</text>
+<text x="914.00" y="70.00" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">13</text>
 <text x="509" y="484" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">AA cost per Intelligence Index task (USD, log scale)</text>
 <text x="20" y="243" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827" transform="rotate(-90 20 243)">AA Intelligence Index score</text>
 </svg>

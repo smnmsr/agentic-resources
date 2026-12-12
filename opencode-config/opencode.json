@@ -434,21 +434,10 @@
           "disabled": true
         },
         "go-medium": {
-          "modelID": "claude-haiku-5-5",
+          "modelID": "mimo-v2.6-pro",
           "name": "Go Medium",
           "disabled": false,
-          "settings": {
-            "effort": "xhigh",
-            "thinking": {
-              "type": "adaptive",
-              "display": "summarized"
-            }
-          },
-          "capabilities": {
-            "reasoning": {
-              "supported": true
-            }
-          }
+          "settings": {}
         },
         "go-nano": {
           "modelID": "gpt-6-luna",
@@ -895,6 +884,9 @@
         "gpt-6.2-sol": {
           "disabled": true
         },
+        "gpt-6.3-astra": {
+          "disabled": true
+        },
         "gpt-image-2.5-sunburst": {
           "disabled": true
         },
@@ -932,6 +924,9 @@
           "disabled": true
         },
         "grok-voice-transcribe-2.0": {
+          "disabled": true
+        },
+        "grok-voice-tts-1.0": {
           "disabled": true
         },
         "hy3-free": {
@@ -1199,6 +1194,9 @@
           "disabled": true
         },
         "seedance-2.5-flash": {
+          "disabled": true
+        },
+        "seedream-5.5": {
           "disabled": true
         },
         "space-bunny-free": {
