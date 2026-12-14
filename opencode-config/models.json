@@ -357,6 +357,12 @@
         "gemini-3.8-flash": {
           "disabled": true
         },
+        "gemini-3.8-flash-lite-tts": {
+          "disabled": true
+        },
+        "gemini-3.8-flash-tts": {
+          "disabled": true
+        },
         "gemini-4-argon": {
           "disabled": true
         },
@@ -385,6 +391,9 @@
           "disabled": true
         },
         "gemini-omni-1.2-flash": {
+          "disabled": true
+        },
+        "gemini-transcribe-1": {
           "disabled": true
         },
         "glm-4.6": {
@@ -586,6 +595,9 @@
           "disabled": true
         },
         "kimi-k3.1-pro": {
+          "disabled": true
+        },
+        "kokoro-82m": {
           "disabled": true
         },
         "laguna-s-2.1-free": {
@@ -813,6 +825,9 @@
         "seedream-5.5": {
           "disabled": true
         },
+        "sonic-3": {
+          "disabled": true
+        },
         "space-bunny-free": {
           "disabled": true
         },
@@ -843,10 +858,25 @@
         "veo-3.1-fast": {
           "disabled": true
         },
+        "voxtral-mini-transcribe-3": {
+          "disabled": true
+        },
+        "voxtral-small-transcribe-3": {
+          "disabled": true
+        },
+        "voxtral-tts-3": {
+          "disabled": true
+        },
         "voyage-4": {
           "disabled": true
         },
         "voyage-code-4": {
+          "disabled": true
+        },
+        "whisper-large-v3": {
+          "disabled": true
+        },
+        "whisper-large-v3-turbo": {
           "disabled": true
         },
         "x-preview-f-free": {
