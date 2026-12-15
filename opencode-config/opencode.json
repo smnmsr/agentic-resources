@@ -701,6 +701,9 @@
         "deepseek-v4.1-flash": {
           "disabled": true
         },
+        "deepseek-v4.1-flash-fast": {
+          "disabled": true
+        },
         "deepseek-v4.1-flash-free": {
           "disabled": true
         },
