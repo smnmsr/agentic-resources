@@ -409,6 +409,9 @@
         "deepseek-v4.1-flash": {
           "disabled": true
         },
+        "deepseek-v4.1-flash-fast": {
+          "disabled": true
+        },
         "gemini-4-argon": {
           "disabled": true
         },
