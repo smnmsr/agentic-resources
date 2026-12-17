@@ -421,6 +421,9 @@
         "gemini-decision-1": {
           "disabled": true
         },
+        "gemini-decision-2": {
+          "disabled": true
+        },
         "gemini-embedding-2": {
           "disabled": true
         },
@@ -560,6 +563,9 @@
           "disabled": true
         },
         "minimax-m4": {
+          "disabled": true
+        },
+        "muse-ember-1.1": {
           "disabled": true
         },
         "muse-ember-1.1-free": {
@@ -768,6 +774,9 @@
           "disabled": true
         },
         "gemini-decision-1": {
+          "disabled": true
+        },
+        "gemini-decision-2": {
           "disabled": true
         },
         "gemini-embedding-001": {

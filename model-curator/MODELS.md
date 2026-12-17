@@ -1,6 +1,6 @@
 # OpenCode model frontiers
 
-**AA Intelligence Index v5.0 · 2026-12-16 · 189 scored configurations**
+**AA Intelligence Index v5.0 · 2026-12-17 · 189 scored configurations**
 
 Higher score, lower AA $/task is better. Each row is a non-dominated model/effort combination.
 Point numbers match table rows. Both plots share numeric axes; task cost is logarithmic.
@@ -8,7 +8,7 @@ AA benchmark-task cost is a proxy—not your OpenCode bill or Go allowance usage
 
 ## Go frontier
 
-**13/38 endpoints matched · 25 configurations · 10 frontier points**
+**13/37 endpoints matched · 25 configurations · 10 frontier points**
 
 ![Go Pareto plot](plots/go.svg)
 
@@ -42,7 +42,7 @@ Not ranked: 1 missing score/cost; 2 unmatched identity/pricing; 1 unsupported ef
 
 ## Paid frontier
 
-**26/129 endpoints matched · 64 configurations · 13 frontier points**
+**26/130 endpoints matched · 64 configurations · 13 frontier points**
 
 ![Paid Pareto plot](plots/paid.svg)
 
@@ -81,8 +81,8 @@ Not ranked: 30 missing score/cost; 7 unmatched identity/pricing; 1 unsupported e
 ## Privacy filter
 
 No request-data training; US/EU hosting only. Unknown endpoints excluded. Reviewed 2026-11-10.
-- Go: `beam-contributor`, `deepseek-v4-pro`, `deepseek-v4.1-flash`, `deepseek-v4.1-flash-fast`, `gemini-decision-1`, `gemini-embedding-2`, `glm-5.4`, `gpt-6-luna-decision`, `hy4-flash`, `iceman-contributor-free`, `jev-1.14`, `longcat-2.5`, `minimax-m4`, `muse-ember-1.1-free`, `muse-spark-1.2-contributor`, `muse-spark-1.3-contributor`, `qwen3-embedding-8b`, `qwen4-max`, `step-5`, `subq-savant-1.4-free`, `text-embedding-3-small`.
-- Paid: `amazon-ergo-1.0`, `bge-m3`, `big-pickle`, `codestral-embed`, `cohere-embed-v5-fast`, `cohere-embed-v5-pro`, `deepseek-v4.1-flash-fast`, `deepseek-v4.1-flash-ultra-fast`, `flint-v1.1-free`, `gemini-3.8-flash-lite-tts`, `gemini-3.8-flash-tts`, `gemini-4-carbon`, `gemini-4-hydrogen`, `gemini-4-neon`, `gemini-decision-1`, `gemini-embedding-001`, `gemini-embedding-2`, `gemini-nano-banana-2.1`, `gemini-nano-banana-3`, `gemini-omni-1.2-flash`, `gemini-transcribe-1`, `gpt-6-luna-decision`, `gpt-6.2-astra`, `gpt-6.2-sol`, `gpt-6.3-astra`, `gpt-image-2.5-sunburst`, `gpt-live-1`, `gpt-live-1.1`, `gpt-transcribe`, `grok-imagine-image-2.0`, `grok-imagine-video-1.5`, `grok-imagine-video-1.5-lite`, `grok-voice-transcribe-2.0`, `grok-voice-tts-1.0`, `hy4-flash-free`, `iceman-free`, `jev-1.13`, `jev-1.13-free`, `jev-1.14`, `kimi-k3.1-pro`, `kokoro-82m`, `mimo-v2.6-flash-free`, `mistral-embed`, `muse-ember-1.1-free`, `nemotron-3.5-lightning-free`, `nemotron-3.5-super-vl-free`, `qwen3-embedding-8b`, `qwen3.8-omni-flash`, `seedance-2.5`, `seedance-2.5-flash`, `seedream-5.5`, `sonic-3`, `subq-savant-1.4-free`, `text-embedding-3-large`, `text-embedding-3-small`, `veo-3.1`, `veo-3.1-fast`, `voxtral-mini-transcribe-3`, `voxtral-small-transcribe-3`, `voxtral-tts-3`, `voyage-4`, `voyage-code-4`, `whisper-large-v3`, `whisper-large-v3-turbo`.
+- Go: `beam-contributor`, `deepseek-v4-pro`, `deepseek-v4.1-flash`, `deepseek-v4.1-flash-fast`, `gemini-decision-1`, `gemini-decision-2`, `gemini-embedding-2`, `glm-5.4`, `gpt-6-luna-decision`, `hy4-flash`, `iceman-contributor-free`, `jev-1.14`, `longcat-2.5`, `minimax-m4`, `muse-ember-1.1`, `qwen3-embedding-8b`, `qwen4-max`, `step-5`, `subq-savant-1.4-free`, `text-embedding-3-small`.
+- Paid: `amazon-ergo-1.0`, `bge-m3`, `big-pickle`, `codestral-embed`, `cohere-embed-v5-fast`, `cohere-embed-v5-pro`, `deepseek-v4.1-flash-fast`, `deepseek-v4.1-flash-ultra-fast`, `flint-v1.1-free`, `gemini-3.8-flash-lite-tts`, `gemini-3.8-flash-tts`, `gemini-4-carbon`, `gemini-4-hydrogen`, `gemini-4-neon`, `gemini-decision-1`, `gemini-decision-2`, `gemini-embedding-001`, `gemini-embedding-2`, `gemini-nano-banana-2.1`, `gemini-nano-banana-3`, `gemini-omni-1.2-flash`, `gemini-transcribe-1`, `gpt-6-luna-decision`, `gpt-6.2-astra`, `gpt-6.2-sol`, `gpt-6.3-astra`, `gpt-image-2.5-sunburst`, `gpt-live-1`, `gpt-live-1.1`, `gpt-transcribe`, `grok-imagine-image-2.0`, `grok-imagine-video-1.5`, `grok-imagine-video-1.5-lite`, `grok-voice-transcribe-2.0`, `grok-voice-tts-1.0`, `hy4-flash-free`, `iceman-free`, `jev-1.13`, `jev-1.13-free`, `jev-1.14`, `kimi-k3.1-pro`, `kokoro-82m`, `mimo-v2.6-flash-free`, `mistral-embed`, `muse-ember-1.1-free`, `nemotron-3.5-lightning-free`, `nemotron-3.5-super-vl-free`, `qwen3-embedding-8b`, `qwen3.8-omni-flash`, `seedance-2.5`, `seedance-2.5-flash`, `seedream-5.5`, `sonic-3`, `subq-savant-1.4-free`, `text-embedding-3-large`, `text-embedding-3-small`, `veo-3.1`, `veo-3.1-fast`, `voxtral-mini-transcribe-3`, `voxtral-small-transcribe-3`, `voxtral-tts-3`, `voyage-4`, `voyage-code-4`, `whisper-large-v3`, `whisper-large-v3-turbo`.
 Policy sources: [Go](https://opencode.ai/docs/console/go#privacy) · [Paid](https://opencode.ai/docs/console/models#privacy).
 
 ## Special pricing
