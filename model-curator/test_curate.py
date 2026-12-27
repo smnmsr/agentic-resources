@@ -43,10 +43,39 @@ class CurateTests(unittest.TestCase):
                 for mid in ("gpt-example", "cheap-example", "unmatched", "client-only"):
                     self.assertTrue(models[mid]["disabled"])
                 self.assertEqual(models[alias]["modelID"], "gpt-example")
-                self.assertEqual(models[alias]["name"], f"{channel} Strong")
+                self.assertEqual(models[alias]["name"], f"{channel} Strong (GPT Example (High))")
+                self.assertIn(alias, models)
                 self.assertEqual(models[alias]["settings"], {"reasoningEffort": "high"})
         self.assertTrue(config["providers"]["opencode-go"]["models"]["public-only"]["disabled"])
         self.assertEqual(config["model"], curate.DEFAULT_MODEL)
+
+    def test_openai_compatible_catalog_models_keep_supported_max_effort(self):
+        for mid, name in (
+            ("deepseek-v4.1-flash", "DeepSeek V4.1 Flash"),
+            ("kimi-k3.1-pro", "Kimi K3.1 Pro"),
+        ):
+            with self.subTest(model=mid):
+                catalog = [model(
+                    mid,
+                    api={"chat-completions": {"sdk": {
+                        "opencodeai": "@opencode/ai/providers/openai-compatible",
+                    }}},
+                    capabilities={"reasoning": {"supported": True, "effort": ["low", "high", "max"]}},
+                )]
+                config = curate.model_config(
+                    [aa(f"{name} (Max)", f"{mid}-max")],
+                    {"Go": catalog}, {"Go": catalog}, {"allowed": {"Go": [mid]}},
+                )
+                alias = config["providers"]["opencode-go"]["models"]["go-strong"]
+                self.assertEqual(alias["modelID"], mid)
+                self.assertEqual(alias["settings"], {"reasoningEffort": "max"})
+
+    def test_api_package_requires_unambiguous_metadata(self):
+        packages = {
+            "chat": {"sdk": {"opencodeai": "@opencode/ai/providers/openai-compatible"}},
+            "messages": {"sdk": {"opencodeai": "@opencode/ai/providers/anthropic"}},
+        }
+        self.assertIsNone(curate.opencode_api_package({"api": packages}))
 
     def test_report_ignores_only_generated_date(self):
         report = curate.render(5, [aa()], {"Go": [model()]}, "2026-11-10")
@@ -86,10 +115,17 @@ class CurateTests(unittest.TestCase):
             self.assertNotEqual((plots / "go.svg").read_text(), old_plot)
 
     def test_alias_settings_and_empty_frontier_fail_closed(self):
-        for mid, key in (("claude-haiku-5-5", "effort"), ("gemini-4-argon", "thinkingConfig")):
-            self.assertIn(key, curate.alias_settings({"id": mid, "effort": "high"}))
+        claude = curate.alias_settings({"id": "claude-haiku-5-5", "effort": "high"})
+        self.assertIn("effort", claude)
+        gemini = curate.alias_settings({"id": "gemini-4-argon", "effort": "high"})
+        self.assertIn("thinkingConfig", gemini)
         with self.assertRaises(ValueError):
-            curate.alias_settings({"id": "unknown", "effort": "high"})
+            curate.alias_settings({
+                "id": "unknown", "effort": "high",
+                "api_package": "@opencode/ai/providers/unreviewed",
+            })
+        with self.assertRaisesRegex(ValueError, "Unreviewed alias effort"):
+            curate.alias_settings({"id": "unknown", "effort": "ultra"})
         with self.assertRaises(ValueError):
             curate.model_config([], {"Go": []}, {"Go": []}, {"allowed": {"Go": []}})
         with self.assertRaisesRegex(ValueError, "No Go frontier"):

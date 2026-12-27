@@ -42,7 +42,7 @@ V2.2.7 treats model-map keys literally: `"*": {"disabled": true}` does not disab
 other models. Wildcard provider policies do not provide per-model filtering.
 Other providers are untouched. Aliases inherit catalog metadata in V2;
 effort mapping is reviewed against V2.2.7 `core/src/variant.ts` and fails for
-unreviewed families rather than guessing.
+unreviewed model families or API packages rather than guessing.
 
 ## Agents and routing
 

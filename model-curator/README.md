@@ -30,7 +30,8 @@ score versus log₂(cost), then chooses the largest drop in score gain per price
 doubling (or the highest-scoring endpoint if no corner remains). Hull candidates
 less than 3 score points apart retain the cheaper option, including across bands.
 Empty bands stay empty. In `models.json` only the channel-prefixed aliases (for
-example, `go-small` and `paid-strong`) are enabled, displayed as `Go Small` and
-`Paid Strong` without the underlying model name. Every catalog model, including
+example, `go-small` and `paid-strong`) are enabled, displayed with the chosen
+model and AA configuration (for example, `Go Small (GPT6.0 Luna (High))`).
+Alias IDs stay stable regardless of the chosen model. Every catalog model, including
 the picked ones, is disabled. Alias settings stay fixed; the default model is `DEFAULT_MODEL` (`go-small`). These editorial defaults
 are `SELECTION` and `MIN_SCORE_GAP` in `curate.py`, not benchmark confidence intervals.

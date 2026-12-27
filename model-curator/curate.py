@@ -113,6 +113,19 @@ def effort_supported(model, effort):
     return effort in reasoning.get("effort", [])
 
 
+def opencode_api_package(model):
+    apis = model.get("api") or {}
+    if not isinstance(apis, dict):
+        return None
+    packages = {
+        api["sdk"].get("opencodeai")
+        for api in apis.values()
+        if isinstance(api, dict) and isinstance(api.get("sdk"), dict)
+        and isinstance(api["sdk"].get("opencodeai"), str)
+    }
+    return next(iter(packages)) if len(packages) == 1 else None
+
+
 def pricing(model):
     text = model.get("cost", {}).get("text", {})
     input_price = text.get("input", {}).get("price")
@@ -186,7 +199,8 @@ def intersect(catalog, aa_models):
                 reasons.add("AA effort not explicitly supported by catalog")
                 continue
             entries.append({"id": model["id"], "aa_name": aa["name"], "slug": aa["slug"],
-                            "effort": effort, "score": score, "cost": task_cost})
+                            "effort": effort, "api_package": opencode_api_package(model),
+                            "score": score, "cost": task_cost})
             matched = True
         if not matched:
             missing.append((model["id"], "; ".join(sorted(reasons)) or "no exact AA identity match"))
@@ -274,19 +288,22 @@ def alias_settings(point):
     effort = point["effort"]
     if effort is None:
         return {}
-    if effort not in {"none", "minimal", "low", "medium", "high", "xhigh", "max"}:
+    if not isinstance(effort, str) or effort not in {"none", "minimal", "low", "medium", "high", "xhigh", "max"}:
         raise ValueError(f"Unreviewed alias effort: {effort}")
-    if point["id"].startswith("claude-"):
+    model_id = point["id"]
+    if model_id.startswith("claude-"):
         if effort == "none":
             return {"thinking": {"type": "disabled"}}
         return {"effort": effort, "thinking": {"type": "adaptive", "display": "summarized"}}
-    if point["id"].startswith("gpt-"):
+    if model_id.startswith("gpt-"):
         return {"reasoningEffort": effort}
-    if point["id"].startswith("gemini-"):
+    if model_id.startswith("gemini-"):
         if effort == "none":
             return {"thinkingConfig": {"includeThoughts": False, "thinkingBudget": 0}}
         return {"thinkingConfig": {"includeThoughts": True, "thinkingLevel": effort}}
-    raise ValueError(f"Unreviewed alias effort mapping: {point['id']} ({effort})")
+    if point.get("api_package") == "@opencode/ai/providers/openai-compatible":
+        return {"reasoningEffort": effort}
+    raise ValueError(f"Unreviewed alias effort mapping: {model_id} ({effort})")
 
 
 def model_config(aa_models, catalogs, public_catalogs, policy, client_catalog=None):
@@ -313,7 +330,7 @@ def model_config(aa_models, catalogs, public_catalogs, policy, client_catalog=No
             if alias in known:
                 raise ValueError(f"Alias collides with catalog model: {alias}")
             models[alias] = {
-                "modelID": point["id"], "name": f"{channel} {tier}",
+                "modelID": point["id"], "name": f"{channel} {tier} ({point['aa_name']})",
                 "disabled": False, "settings": alias_settings(point),
             }
             if point["effort"] is not None:
