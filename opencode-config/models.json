@@ -47,6 +47,9 @@
         "glm-5.3": {
           "disabled": true
         },
+        "glm-5.3-fast": {
+          "disabled": true
+        },
         "glm-5.3-flash": {
           "disabled": true
         },
@@ -54,14 +57,25 @@
           "disabled": true
         },
         "go-medium": {
-          "modelID": "mimo-v2.6-pro",
-          "name": "Go Medium",
+          "modelID": "claude-haiku-5-5",
+          "name": "Go Medium (Claude Haiku 5.5 (Max))",
           "disabled": false,
-          "settings": {}
+          "settings": {
+            "effort": "max",
+            "thinking": {
+              "type": "adaptive",
+              "display": "summarized"
+            }
+          },
+          "capabilities": {
+            "reasoning": {
+              "supported": true
+            }
+          }
         },
         "go-nano": {
           "modelID": "gpt-6-luna",
-          "name": "Go Nano",
+          "name": "Go Nano (GPT-6 Luna (Low))",
           "disabled": false,
           "settings": {
             "reasoningEffort": "low"
@@ -74,10 +88,10 @@
         },
         "go-small": {
           "modelID": "gpt-6-luna",
-          "name": "Go Small",
+          "name": "Go Small (GPT-6 Luna (Max))",
           "disabled": false,
           "settings": {
-            "reasoningEffort": "high"
+            "reasoningEffort": "max"
           },
           "capabilities": {
             "reasoning": {
@@ -86,14 +100,11 @@
           }
         },
         "go-strong": {
-          "modelID": "gemini-4-argon",
-          "name": "Go Strong",
+          "modelID": "kimi-k3.1-pro",
+          "name": "Go Strong (Kimi K3.1 Pro (Max))",
           "disabled": false,
           "settings": {
-            "thinkingConfig": {
-              "includeThoughts": true,
-              "thinkingLevel": "high"
-            }
+            "reasoningEffort": "max"
           },
           "capabilities": {
             "reasoning": {
@@ -134,10 +145,19 @@
         "jev-1.14": {
           "disabled": true
         },
+        "jev-1.16": {
+          "disabled": true
+        },
         "kimi-k3": {
           "disabled": true
         },
         "kimi-k3.1-pro": {
+          "disabled": true
+        },
+        "kimi-k3.1-pro-fast": {
+          "disabled": true
+        },
+        "kimi-k3.2-flash": {
           "disabled": true
         },
         "longcat-2.0": {
@@ -218,7 +238,13 @@
         "step-5-preview-free": {
           "disabled": true
         },
+        "subq-savant-1.4": {
+          "disabled": true
+        },
         "subq-savant-1.4-free": {
+          "disabled": true
+        },
+        "subq-savant-1.5": {
           "disabled": true
         },
         "text-embedding-3-small": {
@@ -282,6 +308,9 @@
         "claude-opus-5-5": {
           "disabled": true
         },
+        "claude-opus-5-6": {
+          "disabled": true
+        },
         "claude-sonnet-4": {
           "disabled": true
         },
@@ -295,6 +324,9 @@
           "disabled": true
         },
         "claude-sonnet-5-5": {
+          "disabled": true
+        },
+        "claude-sonnet-5-6": {
           "disabled": true
         },
         "codestral-embed": {
@@ -399,6 +431,9 @@
         "gemini-embedding-2": {
           "disabled": true
         },
+        "gemini-helium": {
+          "disabled": true
+        },
         "gemini-nano-banana-2.1": {
           "disabled": true
         },
@@ -433,6 +468,9 @@
           "disabled": true
         },
         "glm-5.3": {
+          "disabled": true
+        },
+        "glm-5.3-fast": {
           "disabled": true
         },
         "glm-5.3-flash": {
@@ -573,6 +611,9 @@
         "hy3-preview-free": {
           "disabled": true
         },
+        "hy4": {
+          "disabled": true
+        },
         "hy4-flash-free": {
           "disabled": true
         },
@@ -589,6 +630,9 @@
           "disabled": true
         },
         "jev-1.14": {
+          "disabled": true
+        },
+        "jev-1.16": {
           "disabled": true
         },
         "kimi-k2": {
@@ -610,6 +654,9 @@
           "disabled": true
         },
         "kimi-k3.1-pro": {
+          "disabled": true
+        },
+        "kimi-k3.1-pro-fast": {
           "disabled": true
         },
         "kokoro-82m": {
@@ -660,6 +707,18 @@
         "mimo-v2.6-flash-free": {
           "disabled": true
         },
+        "minimax-h3-highspeed": {
+          "disabled": true
+        },
+        "minimax-h3-image": {
+          "disabled": true
+        },
+        "minimax-h3-lite": {
+          "disabled": true
+        },
+        "minimax-h3-video": {
+          "disabled": true
+        },
         "minimax-m2.1": {
           "disabled": true
         },
@@ -681,6 +740,9 @@
         "minimax-m3-free": {
           "disabled": true
         },
+        "minimax-m3.1-flash": {
+          "disabled": true
+        },
         "minimax-m3.1-flash-free": {
           "disabled": true
         },
@@ -691,6 +753,9 @@
           "disabled": true
         },
         "muse-ember-1.0": {
+          "disabled": true
+        },
+        "muse-ember-1.1": {
           "disabled": true
         },
         "muse-ember-1.1-free": {
@@ -726,6 +791,9 @@
         "nemotron-3.5-lightning-free": {
           "disabled": true
         },
+        "nemotron-3.5-super-vl": {
+          "disabled": true
+        },
         "nemotron-3.5-super-vl-free": {
           "disabled": true
         },
@@ -734,10 +802,10 @@
         },
         "paid-flagship": {
           "modelID": "claude-fable-5-2",
-          "name": "Paid Flagship",
+          "name": "Paid Flagship (Claude Fable 5.2 (Max, Default Fallback))",
           "disabled": false,
           "settings": {
-            "effort": "high",
+            "effort": "max",
             "thinking": {
               "type": "adaptive",
               "display": "summarized"
@@ -750,11 +818,11 @@
           }
         },
         "paid-medium": {
-          "modelID": "gpt-6.1-sol",
-          "name": "Paid Medium",
+          "modelID": "deepseek-v4.1-flash",
+          "name": "Paid Medium (DeepSeek V4.1 Flash 1214 (High))",
           "disabled": false,
           "settings": {
-            "reasoningEffort": "low"
+            "reasoningEffort": "high"
           },
           "capabilities": {
             "reasoning": {
@@ -764,7 +832,7 @@
         },
         "paid-nano": {
           "modelID": "gpt-6-luna",
-          "name": "Paid Nano",
+          "name": "Paid Nano (GPT-6 Luna (Low))",
           "disabled": false,
           "settings": {
             "reasoningEffort": "low"
@@ -777,10 +845,10 @@
         },
         "paid-small": {
           "modelID": "gpt-6-luna",
-          "name": "Paid Small",
+          "name": "Paid Small (GPT-6 Luna (Max))",
           "disabled": false,
           "settings": {
-            "reasoningEffort": "high"
+            "reasoningEffort": "max"
           },
           "capabilities": {
             "reasoning": {
@@ -789,11 +857,15 @@
           }
         },
         "paid-strong": {
-          "modelID": "gpt-6.1-sol",
-          "name": "Paid Strong",
+          "modelID": "claude-fable-5-2",
+          "name": "Paid Strong (Claude Fable 5.2 (Medium, Default Fallback))",
           "disabled": false,
           "settings": {
-            "reasoningEffort": "high"
+            "effort": "medium",
+            "thinking": {
+              "type": "adaptive",
+              "display": "summarized"
+            }
           },
           "capabilities": {
             "reasoning": {
@@ -855,7 +927,13 @@
         "step-5-preview-free": {
           "disabled": true
         },
+        "subq-savant-1.4": {
+          "disabled": true
+        },
         "subq-savant-1.4-free": {
+          "disabled": true
+        },
+        "subq-savant-1.5": {
           "disabled": true
         },
         "text-embedding-3-large": {

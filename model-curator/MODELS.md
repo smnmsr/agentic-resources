@@ -1,6 +1,6 @@
 # OpenCode model frontiers
 
-**AA Intelligence Index v5.0 · 2026-12-18 · 191 scored configurations**
+**AA Intelligence Index v5.1 · 2026-12-27 · 112 scored configurations**
 
 Higher score, lower AA $/task is better. Each row is a non-dominated model/effort combination.
 Point numbers match table rows. Both plots share numeric axes; task cost is logarithmic.
@@ -8,7 +8,7 @@ AA benchmark-task cost is a proxy—not your OpenCode bill or Go allowance usage
 
 ## Go frontier
 
-**13/37 endpoints matched · 25 configurations · 10 frontier points**
+**6/42 endpoints matched · 16 configurations · 9 frontier points**
 
 ![Go Pareto plot](plots/go.svg)
 
@@ -18,31 +18,30 @@ Score bands: Nano <15, Small <25, Medium <40, Strong ≥40 (lower bounds inclusi
 
 | Tier | Plot # | AA configuration | Score | AA $/task |
 |---|---:|---|---:|---:|
-| Nano | 1 | GPT-6 Luna (Low) | 10 | 0.0056 |
-| Small | 3 | GPT-6 Luna (High) | 21 | 0.0845 |
-| Medium | 6 | MiMo-V2.6-Pro | 30 | 0.2600 |
-| Strong | 10 | Gemini 4 Argon (High) | 51 | 7.0600 |
+| Nano | 1 | GPT-6 Luna (Low) | 9 | 0.0048 |
+| Small | 5 | GPT-6 Luna (Max) | 24 | 0.2700 |
+| Medium | 8 | Claude Haiku 5.5 (Max) | 34 | 2.2800 |
+| Strong | 9 | Kimi K3.1 Pro (Max) | 43 | 4.5500 |
 
 ### Full frontier
 
 | # | OpenCode model | AA configuration | Score | AA $/task |
 |---:|---|---|---:|---:|
-| 1 | `gpt-6-luna` | [GPT-6 Luna (Low)](https://artificialanalysis.ai/models/gpt-6-luna-low) | 10 | 0.0056 |
-| 2 | `gpt-6-luna` | [GPT-6 Luna (Medium)](https://artificialanalysis.ai/models/gpt-6-luna-medium) | 18 | 0.0459 |
-| 3 | `gpt-6-luna` | [GPT-6 Luna (High)](https://artificialanalysis.ai/models/gpt-6-luna-high) | 21 | 0.0845 |
-| 4 | `mimo-v2.6-flash` | [MiMo-V2.6-Flash](https://artificialanalysis.ai/models/mimo-v2-6-flash) | 27 | 0.1300 |
-| 5 | `gpt-6-luna` | [GPT-6 Luna (Max)](https://artificialanalysis.ai/models/gpt-6-luna) | 28 | 0.2000 |
-| 6 | `mimo-v2.6-pro` | [MiMo-V2.6-Pro](https://artificialanalysis.ai/models/mimo-v2-6-pro) | 30 | 0.2600 |
-| 7 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Xhigh)](https://artificialanalysis.ai/models/claude-haiku-5-5-xhigh) | 35 | 1.0900 |
-| 8 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Max)](https://artificialanalysis.ai/models/claude-haiku-5-5) | 37 | 1.8700 |
-| 9 | `kimi-k3.1-pro` | [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | 47 | 3.6800 |
-| 10 | `gemini-4-argon` | [Gemini 4 Argon (High)](https://artificialanalysis.ai/models/gemini-4-argon) | 51 | 7.0600 |
+| 1 | `gpt-6-luna` | [GPT-6 Luna (Low)](https://artificialanalysis.ai/models/gpt-6-luna-low) | 9 | 0.0048 |
+| 2 | `gpt-6-luna` | [GPT-6 Luna (Medium)](https://artificialanalysis.ai/models/gpt-6-luna-medium) | 16 | 0.0524 |
+| 3 | `gpt-6-luna` | [GPT-6 Luna (High)](https://artificialanalysis.ai/models/gpt-6-luna-high) | 19 | 0.1100 |
+| 4 | `gpt-6-luna` | [GPT-6 Luna (Xhigh)](https://artificialanalysis.ai/models/gpt-6-luna-xhigh) | 21 | 0.1600 |
+| 5 | `gpt-6-luna` | [GPT-6 Luna (Max)](https://artificialanalysis.ai/models/gpt-6-luna) | 24 | 0.2700 |
+| 6 | `mimo-v2.6-pro` | [MiMo-V2.6-Pro](https://artificialanalysis.ai/models/mimo-v2-6-pro) | 27 | 0.3200 |
+| 7 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Xhigh)](https://artificialanalysis.ai/models/claude-haiku-5-5-xhigh) | 31 | 1.3300 |
+| 8 | `claude-haiku-5-5` | [Claude Haiku 5.5 (Max)](https://artificialanalysis.ai/models/claude-haiku-5-5) | 34 | 2.2800 |
+| 9 | `kimi-k3.1-pro` | [Kimi K3.1 Pro (Max)](https://artificialanalysis.ai/models/kimi-k3-1-pro) | 43 | 4.5500 |
 
-Not ranked: 1 missing score/cost; 2 unmatched identity/pricing; 1 unsupported effort.
+Not ranked: 9 missing score/cost; 2 unmatched identity/pricing.
 
 ## Paid frontier
 
-**26/132 endpoints matched · 64 configurations · 13 frontier points**
+**10/145 endpoints matched · 34 configurations · 15 frontier points**
 
 ![Paid Pareto plot](plots/paid.svg)
 
@@ -52,37 +51,39 @@ Score bands: Nano <15, Small <25, Medium <40, Strong <55, Flagship ≥55 (lower 
 
 | Tier | Plot # | AA configuration | Score | AA $/task |
 |---|---:|---|---:|---:|
-| Nano | 1 | GPT-6 Luna (Low) | 10 | 0.0056 |
-| Small | 3 | GPT-6 Luna (High) | 21 | 0.0845 |
-| Medium | 5 | GPT-6.1 Sol (Low) | 35 | 0.1700 |
-| Strong | 7 | GPT-6.1 Sol (High) | 50 | 0.6400 |
-| Flagship | 12 | Claude Fable 5.2 (High, Default Fallback) | 62 | 9.0800 |
+| Nano | 1 | GPT-6 Luna (Low) | 9 | 0.0048 |
+| Small | 5 | GPT-6 Luna (Max) | 24 | 0.2700 |
+| Medium | 8 | DeepSeek V4.1 Flash 1214 (High) | 37 | 1.1400 |
+| Strong | 12 | Claude Fable 5.2 (Medium, Default Fallback) | 54 | 4.5700 |
+| Flagship | 15 | Claude Fable 5.2 (Max, Default Fallback) | 62 | 32.6700 |
 
 ### Full frontier
 
 | # | OpenCode model | AA configuration | Score | AA $/task |
 |---:|---|---|---:|---:|
-| 1 | `gpt-6-luna` | [GPT-6 Luna (Low)](https://artificialanalysis.ai/models/gpt-6-luna-low) | 10 | 0.0056 |
-| 2 | `gpt-6-luna` | [GPT-6 Luna (Medium)](https://artificialanalysis.ai/models/gpt-6-luna-medium) | 18 | 0.0459 |
-| 3 | `gpt-6-luna` | [GPT-6 Luna (High)](https://artificialanalysis.ai/models/gpt-6-luna-high) | 21 | 0.0845 |
-| 4 | `gpt-6-luna` | [GPT-6 Luna (Xhigh)](https://artificialanalysis.ai/models/gpt-6-luna-xhigh) | 23 | 0.1400 |
-| 5 | `gpt-6.1-sol` | [GPT-6.1 Sol (Low)](https://artificialanalysis.ai/models/gpt-6-1-sol-low) | 35 | 0.1700 |
-| 6 | `gpt-6.1-sol` | [GPT-6.1 Sol (Medium)](https://artificialanalysis.ai/models/gpt-6-1-sol-medium) | 46 | 0.3800 |
-| 7 | `gpt-6.1-sol` | [GPT-6.1 Sol (High)](https://artificialanalysis.ai/models/gpt-6-1-sol-high) | 50 | 0.6400 |
-| 8 | `gpt-6.1-sol` | [GPT-6.1 Sol (Xhigh)](https://artificialanalysis.ai/models/gpt-6-1-sol-xhigh) | 52 | 0.8500 |
-| 9 | `gpt-6.1-sol` | [GPT-6.1 Sol (Max)](https://artificialanalysis.ai/models/gpt-6-1-sol) | 55 | 1.4600 |
-| 10 | `claude-fable-5-2` | [Claude Fable 5.2 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-medium) | 56 | 3.8000 |
-| 11 | `claude-opus-5-5` | [Claude Opus 5.5 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-xhigh) | 58 | 6.0500 |
-| 12 | `claude-fable-5-2` | [Claude Fable 5.2 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-high) | 62 | 9.0800 |
-| 13 | `claude-fable-5-2` | [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | 65 | 26.5400 |
+| 1 | `gpt-6-luna` | [GPT-6 Luna (Low)](https://artificialanalysis.ai/models/gpt-6-luna-low) | 9 | 0.0048 |
+| 2 | `gpt-6-luna` | [GPT-6 Luna (Medium)](https://artificialanalysis.ai/models/gpt-6-luna-medium) | 16 | 0.0524 |
+| 3 | `gpt-6-luna` | [GPT-6 Luna (High)](https://artificialanalysis.ai/models/gpt-6-luna-high) | 19 | 0.1100 |
+| 4 | `gpt-6-luna` | [GPT-6 Luna (Xhigh)](https://artificialanalysis.ai/models/gpt-6-luna-xhigh) | 21 | 0.1600 |
+| 5 | `gpt-6-luna` | [GPT-6 Luna (Max)](https://artificialanalysis.ai/models/gpt-6-luna) | 24 | 0.2700 |
+| 6 | `claude-haiku-5-5` | [Claude Haiku 5.5 (High)](https://artificialanalysis.ai/models/claude-haiku-5-5-high) | 26 | 0.8400 |
+| 7 | `claude-sonnet-5-5` | [Claude Sonnet 5.5 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-5-medium) | 28 | 0.9400 |
+| 8 | `deepseek-v4.1-flash` | [DeepSeek V4.1 Flash 1214 (High)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214-high) | 37 | 1.1400 |
+| 9 | `deepseek-v4.1-flash` | [DeepSeek V4.1 Flash 1214 (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash) | 40 | 1.1700 |
+| 10 | `claude-opus-5-5` | [Claude Opus 5.5 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-medium) | 45 | 2.9100 |
+| 11 | `claude-fable-5-2` | [Claude Fable 5.2 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-low) | 51 | 3.7400 |
+| 12 | `claude-fable-5-2` | [Claude Fable 5.2 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-medium) | 54 | 4.5700 |
+| 13 | `claude-fable-5-2` | [Claude Fable 5.2 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-high) | 58 | 11.0000 |
+| 14 | `claude-fable-5-2` | [Claude Fable 5.2 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-xhigh) | 59 | 18.2200 |
+| 15 | `claude-fable-5-2` | [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | 62 | 32.6700 |
 
-Not ranked: 30 missing score/cost; 7 unmatched identity/pricing; 1 unsupported effort.
+Not ranked: 47 missing score/cost; 7 unmatched identity/pricing.
 
 ## Privacy filter
 
 No request-data training; US/EU hosting only. Unknown endpoints excluded. Reviewed 2026-11-10.
-- Go: `beam-contributor`, `deepseek-v4-pro`, `deepseek-v4.1-flash`, `deepseek-v4.1-flash-fast`, `gemini-decision-1`, `gemini-decision-2`, `gemini-embedding-2`, `glm-5.4`, `gpt-6-luna-decision`, `hy4-flash`, `iceman-contributor-free`, `jev-1.14`, `longcat-2.5`, `minimax-m4`, `muse-ember-1.1`, `qwen3-embedding-8b`, `qwen4-max`, `step-5`, `subq-savant-1.4-free`, `text-embedding-3-small`.
-- Paid: `amazon-ergo-1.0`, `bge-m3`, `big-pickle`, `codestral-embed`, `cohere-embed-v5-fast`, `cohere-embed-v5-pro`, `deepseek-v4.1-flash-fast`, `deepseek-v4.1-flash-ultra-fast`, `flint-v1.1-free`, `gemini-3.8-flash-lite-tts`, `gemini-3.8-flash-tts`, `gemini-4-carbon`, `gemini-4-hydrogen`, `gemini-4-neon`, `gemini-decision-1`, `gemini-decision-2`, `gemini-embedding-001`, `gemini-embedding-2`, `gemini-nano-banana-2.1`, `gemini-nano-banana-3`, `gemini-omni-1.2-flash`, `gemini-transcribe-1`, `gpt-6-luna-decision`, `gpt-6.2-astra`, `gpt-6.2-sol`, `gpt-6.3-astra`, `gpt-image-2.5-sunburst`, `gpt-live-1`, `gpt-live-1.1`, `gpt-transcribe`, `grok-imagine-image-2.0`, `grok-imagine-video-1.5`, `grok-imagine-video-1.5-lite`, `grok-voice-transcribe-2.0`, `grok-voice-tts-1.0`, `hy4-flash-free`, `iceman-free`, `jev-1.13`, `jev-1.13-free`, `jev-1.14`, `kimi-k3.1-pro`, `kokoro-82m`, `mimo-v2.6-flash-free`, `mistral-embed`, `muse-ember-1.1-free`, `muse-image-2.0`, `muse-video-2.0`, `nemotron-3.5-lightning-free`, `nemotron-3.5-super-vl-free`, `qwen3-embedding-8b`, `qwen3.8-omni-flash`, `seedance-2.5`, `seedance-2.5-flash`, `seedream-5.5`, `sonic-3`, `subq-savant-1.4-free`, `text-embedding-3-large`, `text-embedding-3-small`, `veo-3.1`, `veo-3.1-fast`, `voxtral-mini-transcribe-3`, `voxtral-small-transcribe-3`, `voxtral-tts-3`, `voyage-4`, `voyage-code-4`, `whisper-large-v3`, `whisper-large-v3-turbo`.
+- Go: `beam-contributor`, `deepseek-v4-pro`, `deepseek-v4.1-flash`, `deepseek-v4.1-flash-fast`, `gemini-decision-1`, `gemini-decision-2`, `gemini-embedding-2`, `glm-5.3-fast`, `glm-5.4`, `gpt-6-luna-decision`, `hy4-flash`, `iceman-contributor-free`, `jev-1.14`, `jev-1.16`, `kimi-k3.1-pro-fast`, `kimi-k3.2-flash`, `longcat-2.5`, `minimax-m4`, `muse-ember-1.1`, `qwen3-embedding-8b`, `qwen4-max`, `step-5`, `subq-savant-1.4`, `subq-savant-1.5`, `text-embedding-3-small`.
+- Paid: `amazon-ergo-1.0`, `bge-m3`, `big-pickle`, `claude-opus-5-6`, `claude-sonnet-5-6`, `codestral-embed`, `cohere-embed-v5-fast`, `cohere-embed-v5-pro`, `deepseek-v4.1-flash-fast`, `deepseek-v4.1-flash-ultra-fast`, `flint-v1.1-free`, `gemini-3.8-flash-lite-tts`, `gemini-3.8-flash-tts`, `gemini-4-carbon`, `gemini-4-hydrogen`, `gemini-4-neon`, `gemini-decision-1`, `gemini-decision-2`, `gemini-embedding-001`, `gemini-embedding-2`, `gemini-helium`, `gemini-nano-banana-2.1`, `gemini-nano-banana-3`, `gemini-omni-1.2-flash`, `gemini-transcribe-1`, `glm-5.3-fast`, `gpt-6-luna-decision`, `gpt-6.2-astra`, `gpt-6.2-sol`, `gpt-6.3-astra`, `gpt-image-2.5-sunburst`, `gpt-live-1`, `gpt-live-1.1`, `gpt-transcribe`, `grok-imagine-image-2.0`, `grok-imagine-video-1.5`, `grok-imagine-video-1.5-lite`, `grok-voice-transcribe-2.0`, `grok-voice-tts-1.0`, `hy4`, `hy4-flash-free`, `iceman-free`, `jev-1.13`, `jev-1.13-free`, `jev-1.14`, `jev-1.16`, `kimi-k3.1-pro`, `kimi-k3.1-pro-fast`, `kokoro-82m`, `mimo-v2.6-flash-free`, `minimax-h3-highspeed`, `minimax-h3-image`, `minimax-h3-lite`, `minimax-h3-video`, `minimax-m3.1-flash`, `mistral-embed`, `muse-ember-1.1`, `muse-ember-1.1-free`, `muse-image-2.0`, `muse-video-2.0`, `nemotron-3.5-lightning-free`, `nemotron-3.5-super-vl`, `nemotron-3.5-super-vl-free`, `qwen3-embedding-8b`, `qwen3.8-omni-flash`, `seedance-2.5`, `seedance-2.5-flash`, `seedream-5.5`, `sonic-3`, `text-embedding-3-large`, `text-embedding-3-small`, `veo-3.1`, `veo-3.1-fast`, `voxtral-mini-transcribe-3`, `voxtral-small-transcribe-3`, `voxtral-tts-3`, `voyage-4`, `voyage-code-4`, `whisper-large-v3`, `whisper-large-v3-turbo`.
 Policy sources: [Go](https://opencode.ai/docs/console/go#privacy) · [Paid](https://opencode.ai/docs/console/models#privacy).
 
 ## Special pricing
