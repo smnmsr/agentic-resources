@@ -819,10 +819,10 @@
         },
         "paid-medium": {
           "modelID": "deepseek-v4.1-flash",
-          "name": "Paid Medium (DeepSeek V4.1 Flash 1214 (High))",
+          "name": "Paid Medium (DeepSeek V4.1 Flash 1214 (Low))",
           "disabled": false,
           "settings": {
-            "reasoningEffort": "high"
+            "reasoningEffort": "low"
           },
           "capabilities": {
             "reasoning": {

@@ -1,6 +1,6 @@
 # OpenCode model frontiers
 
-**AA Intelligence Index v5.1 · 2026-12-27 · 112 scored configurations**
+**AA Intelligence Index v5.1 · 2026-12-29 · 118 scored configurations**
 
 Higher score, lower AA $/task is better. Each row is a non-dominated model/effort combination.
 Point numbers match table rows. Both plots share numeric axes; task cost is logarithmic.
@@ -41,7 +41,7 @@ Not ranked: 9 missing score/cost; 2 unmatched identity/pricing.
 
 ## Paid frontier
 
-**10/145 endpoints matched · 34 configurations · 15 frontier points**
+**10/145 endpoints matched · 36 configurations · 15 frontier points**
 
 ![Paid Pareto plot](plots/paid.svg)
 
@@ -53,7 +53,7 @@ Score bands: Nano <15, Small <25, Medium <40, Strong <55, Flagship ≥55 (lower 
 |---|---:|---|---:|---:|
 | Nano | 1 | GPT-6 Luna (Low) | 9 | 0.0048 |
 | Small | 5 | GPT-6 Luna (Max) | 24 | 0.2700 |
-| Medium | 8 | DeepSeek V4.1 Flash 1214 (High) | 37 | 1.1400 |
+| Medium | 7 | DeepSeek V4.1 Flash 1214 (Low) | 35 | 0.7700 |
 | Strong | 12 | Claude Fable 5.2 (Medium, Default Fallback) | 54 | 4.5700 |
 | Flagship | 15 | Claude Fable 5.2 (Max, Default Fallback) | 62 | 32.6700 |
 
@@ -66,8 +66,8 @@ Score bands: Nano <15, Small <25, Medium <40, Strong <55, Flagship ≥55 (lower 
 | 3 | `gpt-6-luna` | [GPT-6 Luna (High)](https://artificialanalysis.ai/models/gpt-6-luna-high) | 19 | 0.1100 |
 | 4 | `gpt-6-luna` | [GPT-6 Luna (Xhigh)](https://artificialanalysis.ai/models/gpt-6-luna-xhigh) | 21 | 0.1600 |
 | 5 | `gpt-6-luna` | [GPT-6 Luna (Max)](https://artificialanalysis.ai/models/gpt-6-luna) | 24 | 0.2700 |
-| 6 | `claude-haiku-5-5` | [Claude Haiku 5.5 (High)](https://artificialanalysis.ai/models/claude-haiku-5-5-high) | 26 | 0.8400 |
-| 7 | `claude-sonnet-5-5` | [Claude Sonnet 5.5 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-5-medium) | 28 | 0.9400 |
+| 6 | `deepseek-v4.1-flash` | [DeepSeek V4.1 Flash 1214 (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-non-reasoning) | 25 | 0.7200 |
+| 7 | `deepseek-v4.1-flash` | [DeepSeek V4.1 Flash 1214 (Low)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-low) | 35 | 0.7700 |
 | 8 | `deepseek-v4.1-flash` | [DeepSeek V4.1 Flash 1214 (High)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214-high) | 37 | 1.1400 |
 | 9 | `deepseek-v4.1-flash` | [DeepSeek V4.1 Flash 1214 (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash) | 40 | 1.1700 |
 | 10 | `claude-opus-5-5` | [Claude Opus 5.5 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-medium) | 45 | 2.9100 |
